@@ -1,0 +1,5 @@
+Welcome to the inotebook-react wiki!
+
+Take a glance of home page of iNoteBook application 
+![HomePageSnap](https://user-images.githubusercontent.com/108756541/182086897-a0330d68-b8be-406d-9979-1949c430f73d.JPG)
+
